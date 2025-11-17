@@ -1,0 +1,2 @@
+# Rizky-
+Saya pengen bug
